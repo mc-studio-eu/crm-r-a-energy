@@ -136,7 +136,7 @@ async function enregistrerSociete() {
     <section id="fournisseurs" class="card scroll-mt-20 space-y-4" aria-labelledby="titre-fournisseurs">
       <div>
         <h2 id="titre-fournisseurs" class="text-lg">Fournisseurs</h2>
-        <p class="mt-1 text-sm text-gray-600">Les fournisseurs actifs sont proposés dans les dossiers et les imports. Un fournisseur désactivé reste visible dans les dossiers existants et les filtres financiers.</p>
+        <p class="mt-1 text-sm text-gray-600">Les fournisseurs actifs sont proposés dans les dossiers, les imports et le générateur d’étude. Un fournisseur désactivé reste visible dans les dossiers existants et les filtres financiers.</p>
       </div>
       <form class="flex flex-wrap items-end gap-2" @submit.prevent="enregistrerFournisseur({ nom: nouveauFournisseur.trim() })">
         <label class="min-w-48 max-w-sm flex-1">

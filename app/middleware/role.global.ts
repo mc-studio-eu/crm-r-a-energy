@@ -26,7 +26,8 @@ export default defineNuxtRouteMiddleware(async (to) => {
   }
 
   if (profile.value?.role === 'apporteur_externe' && to.path === '/') return navigateTo('/finances')
-  const rule = ROLE_RULES.find(r => to.path.startsWith(r.prefix))
+  const path = to.path.toLowerCase().replace(/\/+$/, '') || '/'
+  const rule = ROLE_RULES.find(r => path === r.prefix || path.startsWith(r.prefix + '/'))
   if (!rule) return
 
   if (!rule.roles.includes(profile.value.role)) {

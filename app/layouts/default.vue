@@ -26,6 +26,7 @@ const nav = computed<NavItem[]>(() => [
   { to: '/rdv', label: 'Mes RDV', show: profile.value?.role === 'commercial' || profile.value?.role === 'regie_interne', icon: 'calendar' },
   { to: '/planning', label: 'Planning', show: isStaff.value, icon: 'calendar' },
   { to: '/carte', label: 'Carte des RDV', show: isStaff.value, icon: 'map' },
+  { to: '/admin/generateur-etude', label: 'Générateur d’étude', show: isAdmin.value, icon: 'list' },
   { to: '/admin/utilisateurs', label: 'Équipe', show: isAdmin.value, icon: 'team' },
   { to: '/admin/referentiels', label: 'Référentiels', show: isAdmin.value, icon: 'list' },
   { to: '/admin/parametres', label: 'Paramètres', show: isAdmin.value, icon: 'cog' },
